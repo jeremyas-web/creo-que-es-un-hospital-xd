@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+
+<title>Registro Paciente</title>
+
+<!-- CAMBIADO -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Registro Paciente</h1>
+
+<form id="formulario">
+
+<input id="nombres" placeholder="Nombres" required>
+
+<input id="apellidos" placeholder="Apellidos" required>
+
+<input id="dni" placeholder="DNI">
+
+<label>Fecha nacimiento</label>
+
+<input type="date" id="fecha">
+
+<input id="edad" type="number" placeholder="Edad">
+
+<select id="sexo">
+
+<option value="">Sexo</option>
+
+<option>Masculino</option>
+
+<option>Femenino</option>
+
+</select>
+
+<input id="celular" placeholder="Celular">
+
+<input id="correo" placeholder="Correo">
+
+<input id="direccion" placeholder="Dirección">
+
+<input id="distrito" placeholder="Distrito">
+
+<select id="estado">
+
+<option>Soltero</option>
+
+<option>Casado</option>
+
+</select>
+
+
+<h3>Grado Académico</h3>
+
+<select id="grado">
+
+<option value="">Cargando...</option>
+
+</select>
+
+
+<h3>Enfermedad</h3>
+
+<select id="enfermedad">
+
+<option value="">Cargando...</option>
+
+</select>
+
+
+<label>
+
+<input type="checkbox" id="seguro">
+
+Cuenta con seguro
+
+</label>
+
+<input id="tipoSeguro" placeholder="Tipo seguro">
+
+<textarea
+id="obs"
+placeholder="Observaciones">
+</textarea>
+
+<button type="submit">
+
+Registrar
+
+</button>
+
+</form>
+
+<p id="mensaje"></p>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
